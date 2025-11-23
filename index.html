@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>คำนวณปริมาตรน้ำในเขื่อน</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>คำนวณปริมาตรน้ำในเขื่อน ลูกบาศก์เมตร</h1>
+    <form method="POST">
+        <input type="text" name="width" placeholder="ความกว้าง (m)">
+        <input type="text" name="length" placeholder="ความยาว (m)">
+        <input type="text" name="depth" placeholder="ความลึก (m)">
+        <input type="submit" value="คำนวณ">
+    </form>
+
+    {% if volume is not none %}
+        <h2>ปริมาตรน้ำ = {{ volume }} ลูกบาศก์เมตร</h2>
+    {% endif %}
+</body>
+</html>
